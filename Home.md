@@ -10,4 +10,5 @@ auf die nun im Folgenden eingegangen wird.
 
 1. [[Projekt einrichten|1. Einrichtung]]
 2. [[Konfiguration|2. Konfiguration]]
-3. [[Veröffentlichung|3. Veröffentlichung]]
+3. [[Build|3. Build]]
+4. [[Veröffentlichung|4. Veröffentlichung]]
