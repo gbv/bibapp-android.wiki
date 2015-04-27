@@ -8,7 +8,7 @@ Während der Entwicklung lag ein Schwerpunkt auf der möglichst einfachen Anpass
 des Projektes und des Quellcodes, so dass nur wenige zentrale Eingriffe erforderlich sind,
 auf die nun im Folgenden eingegangen wird.
 
-- [[Projekt einrichten|Einrichtung]]
-- [[Konfiguration|Konfiguration]]
-- [[Designanpassungen|Designanpassungen]]
-- [[Veröffentlichung|Veröffentlichung]]
+1. [[Projekt einrichten|1. Einrichtung]]
+2. [[Konfiguration|2. Konfiguration]]
+3. [[Designanpassungen|3. Designanpassungen]]
+4. [[Veröffentlichung|4. 1. Veröffentlichung]]
