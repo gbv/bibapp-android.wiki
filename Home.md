@@ -11,4 +11,4 @@ auf die nun im Folgenden eingegangen wird.
 1. [[Projekt einrichten|1. Einrichtung]]
 2. [[Konfiguration|2. Konfiguration]]
 3. [[Designanpassungen|3. Designanpassungen]]
-4. [[Veröffentlichung|4. 1. Veröffentlichung]]
+4. [[Veröffentlichung|4. Veröffentlichung]]
